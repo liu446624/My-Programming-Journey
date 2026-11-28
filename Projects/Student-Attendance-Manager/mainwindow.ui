@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>811</width>
+    <height>411</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <layout class="QVBoxLayout" name="verticalLayout_3">
+        <item>
+         <widget class="QLabel" name="label_9">
+          <property name="font">
+           <font>
+            <family>Noto Serif SC SemiBold</family>
+            <pointsize>20</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>学生考勤管理系统</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout">
+            <item>
+             <widget class="QPushButton" name="pushButton_4">
+              <property name="statusTip">
+               <string>删除对应学号的学生及其记录</string>
+              </property>
+              <property name="text">
+               <string>删除学生</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_7">
+              <property name="statusTip">
+               <string>编辑对应学号的学生记录（可能会对考勤进行更改）</string>
+              </property>
+              <property name="text">
+               <string>编辑学生</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton">
+              <property name="statusTip">
+               <string>添加学生记录</string>
+              </property>
+              <property name="text">
+               <string>添加学生</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_9">
+              <property name="statusTip">
+               <string>查看所有学生记录</string>
+              </property>
+              <property name="text">
+               <string>显示学生</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_2">
+            <item>
+             <widget class="QPushButton" name="pushButton_2">
+              <property name="statusTip">
+               <string>添加考勤记录</string>
+              </property>
+              <property name="text">
+               <string>添加考勤记录</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_3">
+              <property name="statusTip">
+               <string>输入学号查询学生考勤</string>
+              </property>
+              <property name="text">
+               <string>查询学生考勤</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_6">
+              <property name="statusTip">
+               <string>查看某一课程全部考勤</string>
+              </property>
+              <property name="text">
+               <string>查询课程考勤</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_5">
+              <property name="statusTip">
+               <string>查看所有考勤记录</string>
+              </property>
+              <property name="text">
+               <string>显示并编辑考勤记录</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item row="1" column="0">
+       <widget class="QPushButton" name="pushButton_8">
+        <property name="text">
+         <string>退出系统</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>811</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="statusTip">
+     <string>操作文件</string>
+    </property>
+    <property name="title">
+     <string>文件</string>
+    </property>
+    <addaction name="actionsave"/>
+    <addaction name="actionload"/>
+   </widget>
+   <addaction name="menu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionsave">
+   <property name="text">
+    <string>save</string>
+   </property>
+   <property name="statusTip">
+    <string>保存文件</string>
+   </property>
+  </action>
+  <action name="actionload">
+   <property name="text">
+    <string>load</string>
+   </property>
+   <property name="statusTip">
+    <string>加载文件</string>
+   </property>
+  </action>
+  <action name="actionname">
+   <property name="text">
+    <string>name</string>
+   </property>
+   <property name="statusTip">
+    <string>根据姓名</string>
+   </property>
+  </action>
+  <action name="actionclass">
+   <property name="text">
+    <string>class</string>
+   </property>
+   <property name="statusTip">
+    <string>根据课程</string>
+   </property>
+  </action>
+  <action name="actionmanifest">
+   <property name="text">
+    <string>manifest</string>
+   </property>
+   <property name="statusTip">
+    <string>显示全部记录</string>
+   </property>
+  </action>
+  <action name="actionedit">
+   <property name="text">
+    <string>edit</string>
+   </property>
+   <property name="statusTip">
+    <string>编辑学生信息</string>
+   </property>
+  </action>
+  <action name="actionappend">
+   <property name="text">
+    <string>append</string>
+   </property>
+   <property name="statusTip">
+    <string>增加新记录</string>
+   </property>
+  </action>
+  <action name="actiondelete">
+   <property name="text">
+    <string>delete</string>
+   </property>
+   <property name="statusTip">
+    <string>删除已有记录</string>
+   </property>
+  </action>
+  <action name="actionsearch">
+   <property name="text">
+    <string>search</string>
+   </property>
+   <property name="statusTip">
+    <string>按学生信息查询已有记录</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

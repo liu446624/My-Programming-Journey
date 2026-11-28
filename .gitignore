@@ -1,0 +1,52 @@
+
+# =========================
+# 编译生成文件
+# =========================
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# =========================
+# Dev-C++ 临时文件
+# =========================
+*.layout
+*.depend
+*.bak
+
+# =========================
+# Visual Studio / VS Code
+# =========================
+.vscode/
+.idea/
+.vs/
+
+# =========================
+# 系统生成文件
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# 日志和临时文件
+# =========================
+*.log
+*.tmp
+*.stackdump
+# Qt Creator
+.qtcreator/
+
+# CMake build directories
+build/
+build-*/
+cmake-build-*/
+
+# Qt Creator user configuration
+*.pro.user
+*.pro.user.*
+# Unused Qt UI backup files
+Projects/unused-ui-backup/
